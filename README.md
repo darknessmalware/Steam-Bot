@@ -1,31 +1,24 @@
 
 
-**IMPORTANT NOTE**
+**STEP-BY-STEP GUIDE**
 
-Please create .env file and put these into the file:
+Write your STEAM API token and Discord Bot Token into .env file.
 
-```
-STEAM_KEY='' 
-BOT_TOKEN=''
-```
-
-And write your STEAM API token and Discord Bot Token.
-
-After that create .venv:
+Create venv (.venv):
 
 ```
 python -m venv .venv (Windows)
 python3 -m venv .venv (Linux)
 ```
 
-Activate it:
+Activate venv:
 
 ```
 .venv/Scripts/activate (Windows)
 source .venv/bin/activate (Linux)
 ```
 
-When you activated .venv install requirements:
+Install requirements:
 
 ```
 pip install -r requirements.txt
